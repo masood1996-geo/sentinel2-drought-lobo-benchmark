@@ -1,0 +1,10 @@
+data/*.parquet
+data/*.csv
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

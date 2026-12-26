@@ -1,0 +1,17 @@
+feature_set,protocol,roc_auc
+Pixel_Only_NoSWIR,SpatialBlock,0.7797
+Pixel_Only_NoSWIR,Temporal,0.6455
+Pixel_Only_NoSWIR,LOBO,0.6898
+Pixel_Only_NoSWIR,DE_to_US,0.6201
+Pixel_Plus_DOY,SpatialBlock,0.8994
+Pixel_Plus_DOY,Temporal,0.6032
+Pixel_Plus_DOY,LOBO,0.5965
+Pixel_Plus_DOY,DE_to_US,0.5432
+Pixel_Plus_Clim,SpatialBlock,0.8715
+Pixel_Plus_Clim,Temporal,0.6433
+Pixel_Plus_Clim,LOBO,0.5955
+Pixel_Plus_Clim,DE_to_US,0.526
+Strict_NoSWIR_Full,SpatialBlock,0.9094
+Strict_NoSWIR_Full,Temporal,0.636
+Strict_NoSWIR_Full,LOBO,0.609
+Strict_NoSWIR_Full,DE_to_US,0.4954

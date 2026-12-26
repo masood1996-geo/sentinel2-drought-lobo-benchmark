@@ -1,0 +1,15 @@
+feature,gain
+median_doy,0.100593485
+ps_tmax_anom_c,0.09780546
+ps_prcp_anom_mm,0.09563636
+gs_tmax_z,0.08765969
+gs_hot_days_30c,0.08622565
+gs_prcp_anom_mm,0.08507844
+evi_mean,0.08277803
+water_frac,0.06421384
+gs_dry_day_frac,0.06413216
+gs_tmax_anom_c,0.06378481
+gs_prcp_z,0.06289528
+ndvi_mean,0.046888284
+ndwi_mean,0.03358805
+ndvi_std,0.028720405

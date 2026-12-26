@@ -1,0 +1,9 @@
+basin,cov90_source_cal,width_source_cal,cov90_target_2yr_cal,width_target_2yr_cal
+de_bavaria_alpine,0.9519,0.3175,0.9059,0.2396
+de_harz_forest,0.8523,0.3252,0.9673,0.529
+de_leipzig_ufz,0.7641,0.308,0.8043,0.349
+de_potsdam_berlin,0.9712,0.3341,0.8626,0.129
+de_rhine_cologne,0.7656,0.294,0.8799,0.4419
+de_spreewald,0.7291,0.2934,0.641,0.2545
+us_wi_madison,0.8844,0.3175,0.8365,0.2525
+us_wi_milwaukee,0.9555,0.3198,0.9555,0.3195
