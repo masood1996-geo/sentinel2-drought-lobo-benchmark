@@ -1,6 +1,14 @@
 # Sentinel-2 L2A Eight-Basin Drought LOBO Benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25689325.svg)](https://doi.org/10.5281/zenodo.25689325)
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset%20Mirror-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/masoodsultan/sentinel2-drought-lobo-benchmark)
+[![License: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
+
 Reproducible benchmark code, figures, and results examining **basin-year fingerprinting**, **SWIR1/BSI proxy leakage**, and **split-conformal uncertainty collapse** across **721,470 peak-summer 200 m super-pixels** in Germany and the United States (`2018 to 2025`, 64/64 basin-years).
+
+- **Companion article:** https://blog.masoodsultan.com/posts/spatial-block-cv-drought-lobo-benchmark
+- **Canonical dataset archive (Zenodo, CC BY 4.0):** https://doi.org/10.5281/zenodo.25689325 (Concept DOI for all versions: https://doi.org/10.5281/zenodo.25689324)
+- **Convenience mirror (Kaggle, no separate DOI):** https://www.kaggle.com/datasets/masoodsultan/sentinel2-drought-lobo-benchmark
 
 ![Validation protocol collapse across five protocols and four model families](figures/protocol_collapse.png)
 
@@ -56,6 +64,21 @@ data/                           # Expected dataset directory (see DATA_CARD.md)
 DATA_CARD.md                    # Schema, basins, STAC offset guard, and source attributions
 ```
 
+## Dataset Download
+
+The 46.0 MB dataset (8 basin GeoParquet cubes, WMO 1991 to 2020 NOAA GHCND anomalies, USGS daily streamflow, STAC provenance metadata, and SHA-256 checksums) is archived on Zenodo and mirrored on Kaggle:
+
+- **Zenodo (canonical, citable DOI):** https://doi.org/10.5281/zenodo.25689325 (`CC BY 4.0`)
+- **Kaggle (one-click GPU notebook mirror):** https://www.kaggle.com/datasets/masoodsultan/sentinel2-drought-lobo-benchmark
+
+Download into `./data` with the Kaggle CLI:
+
+```bash
+kaggle datasets download -d masoodsultan/sentinel2-drought-lobo-benchmark -p ./data --unzip
+```
+
+Or download directly from Zenodo (no login required) and verify with `SHA256SUMS.txt`. See [data/README.md](data/README.md) and [DATA_CARD.md](DATA_CARD.md) for schema and leakage warnings.
+
 ## Quickstart
 
 ```bash
@@ -66,9 +89,22 @@ python src/run_ablation_followup.py --data-dir ./data --out-dir ./results --fig-
 
 ## License & Citation
 
-Code and benchmark results are released under the [MIT License](LICENSE). Underlying Sentinel-2, NOAA GHCND, and USGS NWIS datasets remain governed by their respective public licenses (see [DATA_CARD.md](DATA_CARD.md)).
+Code and benchmark results are released under the [MIT License](LICENSE). The derived benchmark dataset tables are released under **CC BY 4.0** on Zenodo (containing modified Copernicus Sentinel data 2018 to 2025, NOAA GHCND, and USGS NWIS; see [DATA_CARD.md](DATA_CARD.md)).
+
+```bibtex
+@dataset{sultan_2026_sentinel2_drought_lobo,
+  author    = {Sultan, Masood},
+  title     = {Peak-Summer 8-Basin Sentinel-2 L2A Drought LOBO Benchmark Cube (Germany and US, 2018 to 2025)},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25689325},
+  url       = {https://doi.org/10.5281/zenodo.25689325}
+}
+```
 
 - Author: Masood Sultan (`info@masoodsultan.com`)
 - Website: https://masoodsultan.com
-- Blog: https://blog.masoodsultan.com
+- Blog: https://blog.masoodsultan.com/posts/spatial-block-cv-drought-lobo-benchmark
 - ORCID: https://orcid.org/0000-0003-3123-1461
+- Kaggle: https://www.kaggle.com/datasets/masoodsultan/sentinel2-drought-lobo-benchmark

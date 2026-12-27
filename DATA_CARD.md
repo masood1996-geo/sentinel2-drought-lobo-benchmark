@@ -2,6 +2,11 @@
 
 Analysis-ready GeoParquet super-pixel cubes (`200 m`) for benchmarking **spatial-block vs. temporal vs. Leave-One-Basin-Out (LOBO) vs. cross-continent zero-shot** drought and vegetation moisture-stress prediction, paired with **WMO 1991 to 2020** climate anomalies and **USGS** daily streamflow.
 
+## Download & Mirrors
+- **Canonical archive (Zenodo, CC BY 4.0):** https://doi.org/10.5281/zenodo.25689325 (Concept DOI for all versions: https://doi.org/10.5281/zenodo.25689324)
+- **Kaggle mirror (no separate DOI):** https://www.kaggle.com/datasets/masoodsultan/sentinel2-drought-lobo-benchmark
+- **Companion article:** https://blog.masoodsultan.com/posts/spatial-block-cv-drought-lobo-benchmark
+
 ## Contents (`46.0 MB` total)
 - **8 basin Parquet files (`721,470` rows, `64/64` basin-years, `2018 to 2025`, peak summer `Jun 15 to Aug 31`):**
   - `de_bavaria_alpine_peak_summer_200m.parquet` (`94,530` rows, `36` spatial folds)
@@ -37,7 +42,8 @@ Analysis-ready GeoParquet super-pixel cubes (`200 m`) for benchmarking **spatial
 - **LOBO Split-Conformal 90% PI Coverage (`ndmi_anom`):** `64.8%` with `Strict_NoSWIR_Full` vs. **`85.9%`** with `Pixel_Only_NoSWIR` (target-basin 2-year recalibration: `85.7%`).
 
 ## Data Sources & Attribution
-- Sentinel-2 L2A COGs: Copernicus Sentinel data via Element84 Earth Search STAC (`CC BY-SA 4.0` / Copernicus Open Access).
+- Derived benchmark tables and metadata: **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/), archived on Zenodo (`10.5281/zenodo.25689325`).
+- Sentinel-2 L2A COGs: Contains modified Copernicus Sentinel data (`2018 to 2025`), accessed via Element84 Earth Search STAC (free, full, and open Copernicus Sentinel data terms).
 - Climate anomalies: NOAA Global Historical Climatology Network Daily (GHCND) via Google Cloud BigQuery public datasets.
 - Streamflow: U.S. Geological Survey (USGS) National Water Information System (NWIS, public domain).
 - Author: Masood Sultan (`info@masoodsultan.com`, `https://orcid.org/0000-0003-3123-1461`, `https://blog.masoodsultan.com`).
